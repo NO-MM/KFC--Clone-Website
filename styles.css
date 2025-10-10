@@ -1,5 +1,153 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    text-align: left;
+    background-color: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
 /********* Banner, Header and Nav code **********/
-/********* S.sides-menu {
+
+
+/********* Promo, location and search menu code ********/
+right-menu-nav-col {
+    margin-left: 0;
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.promos-container {
+    background-color: #fff;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#promos-header {
+    color: #202124 ;
+    font: 38px;
+
+}
+
+#startOrder-component {
+   display: flex;
+    background-color: #e4002b;
+    height: 68px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.startOrderParent {
+    display: flex;
+    margin: .5% auto;
+    margin-top: 0.5%;
+    margin-right: auto;
+    margin-bottom: 0.5%;
+    margin-left: auto;
+    align-items: center;
+}
+
+.startOrderParent .startOrderTxt {
+    font-family: var(--fontFamilyCondensed);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: #fff;
+    margin: auto 15px auto auto;
+    min-width: 142px;
+}
+
+.startOrderBtn {
+    height: 2.75rem;
+    padding: 0 2.5rem;
+    border: 0;
+    border-radius: 1.4rem;
+    font-size: .8rem;
+    line-height: 2.75rem;
+    font-family: var(--fontFamilyRegular);
+    font-style: normal;
+    font-weight: 500;
+    text-align: center;
+    display: inline-block;
+    position: relative;
+}
+
+.search-menu-input {
+    position: relative;
+    width: 15%;
+}
+
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.search-icon img {
+    width: 16px;
+    height: 16px;
+}
+
+.check-input-box {
+    width: 100%;
+    padding-left: 36px;
+    height: 40px;
+    box-sizing: border-box;
+    border: 1px solid #e3e3e3;
+    border-radius: 1.4rem;
+}
+
+.medium-menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+    justify-content: flex-start;
+}
+
+.medium-menu-container .medium-category-name h2 {
+    font-family: var(--fontFamilyCondensed);
+    font-style: normal;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #000;
+    font-size: 44px;
+    line-height: 58px;
+}
+
+
+h2 {
+    margin-top: 0;
+    display: block;
+    margin-bottom: -1rem;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+/********* Menu code **********/
+.sides-menu {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
@@ -48,9 +196,7 @@
   padding: 6px 14px;
   border-radius: 20px;
   font-weight: bold;
-}ide bar code **********/
-/********* Main menu code **********/
-
+}
 
 /********* FOOTER **********/
 
