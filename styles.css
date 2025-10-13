@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /********* Base Styles *********/
 body {
     margin: 0;
@@ -216,6 +217,9 @@ h2 {
 
 
 /********* Menu Grid **********/
+=======
+/********* Banner, Header and Nav code **********/
+>>>>>>> 38d498399be2f4b516291a81783f792c252b2c45
 .sides-menu {
   display: grid;
   grid-template-columns: repeat(3,1fr);
@@ -231,20 +235,49 @@ h2 {
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
   text-align: center;
   padding: 20px;
+<<<<<<< HEAD
   box-sizing: border-box;
 }
 
 .side-item img:hover {
   transform: scale(1.2);
  
+=======
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
+  -moz-transition: transform 0.3s ease, box-shadow 0.3s ease;
+  -ms-transition: transform 0.3s ease, box-shadow 0.3s ease;
+  -o-transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.side-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  -webkit-transform: translateY(-5px);
+  -moz-transform: translateY(-5px);
+  -ms-transform: translateY(-5px);
+  -o-transform: translateY(-5px);
+>>>>>>> 38d498399be2f4b516291a81783f792c252b2c45
 }
 
 .side-item img {
   width: 100%;
   height: 160px;
   object-fit: cover;
+<<<<<<< HEAD
   transition: transform 0.3s ease;
   cursor: pointer;
+=======
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+>>>>>>> 38d498399be2f4b516291a81783f792c252b2c45
 }
 
 .side-item h3 {
@@ -267,6 +300,8 @@ h2 {
   border-radius: 20px;
   font-weight: bold;
 }
+/********* Main menu code **********/
+
 
 /********* FOOTER **********/
 
