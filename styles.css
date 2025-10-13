@@ -1,3 +1,4 @@
+/********* Base Styles *********/
 body {
     margin: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -18,18 +19,73 @@ div {
     unicode-bidi: isolate;
 }
 
-/********* Banner, Header and Nav code **********/
+/********* TOP NAV *********/
 
-
-/********* Promo, location and search menu code ********/
-right-menu-nav-col {
-    margin-left: 0;
-    position: relative;
+/********* Layout Wrappers *********/
+.menu-layout {
+    display: flex;
     width: 100%;
-    padding-right: 15px;
-    padding-left: 15px;
+    align-items: flex-start;
 }
 
+#menu-list-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#menu-list-wrapper img,
+#menu-list-wrapper h1,
+#menu-list-wrapper ul {
+    display: block;
+    width: 100%;
+}
+
+
+/********* Left Menu Navigation *********/
+.left-menu-nav-col {
+    width: 25%;
+    padding: 20px;
+    align-items: center;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.left-menu-nav-col img {
+  width: 60px;
+  height: 80px;
+}
+
+.left-ul, .a-category {
+    font-size: 33px;
+    font-family: var(--fontFamilyMedium);
+    font-weight: 500;
+    letter-spacing: -.1px;
+    background-color: transparent;
+    color: #494949;;
+    text-decoration: none;
+    list-style: none;
+    padding-left: 120px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    cursor: pointer;
+}
+
+/********* Right Menu Navigation *********/
+.right-menu-nav-col {
+  margin-left: 0;
+  position: relative;
+  width: 90%;
+}
+.right-menu-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    gap: 20px;
+    padding: 20px;
+}
+
+/******** Promo Section ********/
 .promos-container {
     background-color: #fff;
     overflow: hidden;
@@ -39,15 +95,15 @@ right-menu-nav-col {
 #promos-header {
     color: #202124 ;
     font: 38px;
+    margin-bottom: 10px;
 
 }
 
+/********* Start Order Component *********/
 #startOrder-component {
-   display: flex;
+    display: flex;
     background-color: #e4002b;
     height: 68px;
-    margin-top: 15px;
-    margin-bottom: 15px;
 }
 
 .startOrderParent {
@@ -64,7 +120,7 @@ right-menu-nav-col {
     font-family: var(--fontFamilyCondensed);
     font-style: normal;
     font-weight: 700;
-    font-size: 18px;
+    font-size: 38px;
     line-height: 20px;
     letter-spacing: .5px;
     text-transform: uppercase;
@@ -86,8 +142,14 @@ right-menu-nav-col {
     text-align: center;
     display: inline-block;
     position: relative;
+    transition-property: background-color, color;
+    transition-duration: .35s;
+    transition-timing-function: cubic-bezier(.15, .45, .6, 1);
+    cursor: pointer;
+   
 }
 
+/********* Search Menu ********/
 .search-menu-input {
     position: relative;
     width: 15%;
@@ -108,6 +170,7 @@ right-menu-nav-col {
 }
 
 .check-input-box {
+    font-size: medium;
     width: 100%;
     padding-left: 36px;
     height: 40px;
@@ -116,29 +179,34 @@ right-menu-nav-col {
     border-radius: 1.4rem;
 }
 
+/********* Medium Menu *********/
 .medium-menu-container {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
-    margin-top: 30px;
-    justify-content: flex-start;
+    margin-top: 10px;
+
 }
 
 .medium-menu-container .medium-category-name h2 {
-    font-family: var(--fontFamilyCondensed);
-    font-style: normal;
     text-transform: uppercase;
     font-weight: 700;
     color: #000;
-    font-size: 44px;
-    line-height: 58px;
+    font-size: 68px;
+    margin: 0;
 }
 
+/********* HEADINGS *********/
+h1 {
+  font-size: 78px;
+  padding-left: 230px;
+}
 
 h2 {
+    font-size: 78px;
     margin-top: 0;
     display: block;
-    margin-bottom: -1rem;
+    margin-bottom: 0.5rem;
     margin-block-start: 0.83em;
     margin-block-end: 0.83em;
     margin-inline-start: 0px;
@@ -146,10 +214,11 @@ h2 {
     unicode-bidi: isolate;
 }
 
-/********* Menu code **********/
+
+/********* Menu Grid **********/
 .sides-menu {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(3,1fr);
   gap: 20px;
   max-width: 1100px;
   margin: 40px auto;
@@ -162,19 +231,20 @@ h2 {
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
   text-align: center;
   padding: 20px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
 }
 
-.side-item:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+.side-item img:hover {
+  transform: scale(1.2);
+ 
 }
 
 .side-item img {
   width: 100%;
   height: 160px;
   object-fit: cover;
-  border-radius: 10px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
 }
 
 .side-item h3 {
