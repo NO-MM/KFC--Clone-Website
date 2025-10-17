@@ -28,7 +28,7 @@ div {
   unicode-bidi: isolate;
 }
 
-/********* TOP NAV *********/
+/********* TOP NAV & HEADER *********/
 .top-nav-wrapper {
 position: fixed;
 top: 0;
@@ -217,7 +217,8 @@ box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 .left-menu-nav-col img {
   width: 25px;
   height: 45px;
-  padding-right: 25px;
+  padding-right: 57px;
+  margin-top: -3px;
 }
 
 .left-ul li {
@@ -255,6 +256,8 @@ a {
   padding: 10px;
   padding: 250px 10px 10px 10px;
 }
+
+
 
 /******** Promo Section ********/
 .promos-container {
@@ -323,13 +326,25 @@ a {
   position: relative;
   width: 15%;
   padding-top: 40px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid transparent;
+}
+
+.search-menu-input::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -5px;
+  width: 900px;
+  height: 2px;
+  background-color: black;
 }
 
 .search-icon {
   position: absolute;
   top: 50%;
   left: 10px;
-  padding-top: 45px;
+  padding-top: 30px;
   transform: translateY(-50%);
   pointer-events: none;
 }
@@ -340,7 +355,7 @@ a {
 }
 
 .check-input-box {
-  font-size: 9px;
+  font-size: 12px;
   width: 190px;
   padding-left: 36px;
   height: 40px;
@@ -365,6 +380,10 @@ a {
   margin: 0;
 }
 
+#promosRwds, #new-limited-time {
+  padding-top: 30px;
+}
+
 /********* HEADINGS *********/
 h1 {
   font-size: 28px;
@@ -372,7 +391,7 @@ h1 {
 }
 
 h2 {
-  font-size: 28px;
+  font-size: 38px;
   margin-top: 0;
   display: block;
   margin-bottom: 0.5rem;
@@ -420,19 +439,114 @@ h2 {
   font-size: 16px;
 }
 
-.side-item p {
-  font-size: 0.9rem;
-  color: #555;
-  margin-bottom: 10px;
+/********* Navigation Links **********/
+.menu-header {
+  display: flex;
+  padding-left: 50px;
+  align-items: center;
+  padding-top: 270px;
+  margin-bottom: 20px;
+  text-decoration: underline;
 }
 
-.price {
-  display: inline-block;
-  background-color: #b90d0d;
-  color: white;
-  padding: 6px 14px;
-  border-radius: 20px;
+.menu-link {
+  font-size: 1.5rem;
   font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+.menu-cards-link {
+  font-size: 1rem;
+  text-decoration: none;
+  color: #666;
+}
+
+.menu-one {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1400px;
+  padding: 40px 120px;
+  gap: 40px;
+  margin: 0 auto;
+}
+
+
+.left-side-item {
+  width: 750px;
+  height: 650px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.main-item .item-info {
+  width: 670px;
+  height: 470px;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.left-side-item img:hover {
+  transform: scale(1.2);
+}
+
+.left-side-item img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.item-info {
+  height: 230px;
+  width: 530px;
+  padding-top: 20px;
+  border-radius: 2px;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.item-info h2 {
+  font-size: 28px;
+  margin: 0 0;
+  padding-left: 22px;
+}
+
+.item-info p {
+  padding-top: 15px;
+  margin-left: 22px ;
+}
+
+.right-side-item {
+  height: 90px;
+  width: 410px;
+  background-color: #fff6e3; 
+  border-radius: 2px;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.info-with-icon {
+  display: flex;
+  padding-left: 20px;
+  padding-right: 20px;
+  gap: 2px;
+}
+
+.info-icon {
+  width: 24px;
+  height: 24px;
 }
 
 /********* FOOTER **********/
